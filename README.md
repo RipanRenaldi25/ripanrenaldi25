@@ -13,7 +13,7 @@ Jika kamu tertarik untuk berkenalan dan terhubung, silakan connect dengan akun [
 <p align="center">
   <a href="https://github.com/RipanRenaldi">
     <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=RipanRenaldi&layout=compact&langs_count=8&theme=algolia"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=RipanRenaldi25&layout=compact&langs_count=8&theme=algolia"
       alt="Top Languages"
       width="100%"
     />
