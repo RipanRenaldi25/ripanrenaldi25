@@ -11,7 +11,7 @@ Saya telah berhasil membuat beberapa project aplikasi, adapun project yang telah
 Jika kamu tertarik untuk berkenalan dan terhubung, silakan connect dengan akun [Linkedin](https://www.linkedin.com/in/ripan-renaldi-792442233/) berikut.
 
 <p align="center">
-  <a href="https://github.com/RipanRenaldi">
+  <a href="https://github.com/RipanRenaldi25">
     <img
       src="https://github-stats-extended.vercel.app/api/top-langs/?username=RipanRenaldi25&layout=compact&langs_count=8&theme=algolia"
       alt="Top Languages"
