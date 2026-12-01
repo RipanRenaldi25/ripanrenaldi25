@@ -13,14 +13,9 @@ Jika kamu tertarik untuk berkenalan dan terhubung, silakan connect dengan akun [
 <p align="center">
   <a href="https://github.com/RipanRenaldi">
     <img
-      height="180em"
-      src="https://github-readme-stats-eight-theta.vercel.app/api?username=RipanRenaldi&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"
-      alt="GitHub Stats"
-    />
-    <img
-      height="180em"
-      src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=RipanRenaldi&layout=compact&langs_count=8&theme=algolia"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=RipanRenaldi&layout=compact&langs_count=8&theme=algolia"
       alt="Top Languages"
+      width="100%"
     />
   </a>
 </p>
