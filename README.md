@@ -1,18 +1,14 @@
 ### Halo Semua! 👋
 
-Perkenalkan nama saya **Ripan Renaldi**.  
-
+Perkenalkan saya **Ripan Renaldi**.  
 Saya seorang **full-stack web developer**.  
-
 Saya telah berhasil membuat beberapa project aplikasi, adapun project yang telah saya buat yaitu :   
 
-* **[Sistem Manajemen Sekolahan (Khusus pembayaran SPP dan gaji guru)](https://github.com/RipanRenaldi/app-sistem-manajemen-sekolahan)**  
-*  **[*Simple Landing Page* untuk *Company Profile*](https://ripanrenaldi.github.io)**
-* **[Prediksi Kualitas Air Layak Minum atau Tidak](https://)**
-* **[*Predictive Analytics For Laptop Prices*](https://github.com/RipanRenaldi/project-01-predictiveanalytics)**
-* **[Sistem Rekomendasi Buku dengan Pendekatan *Collaborative Filtering*](https://github.com/RipanRenaldi/project-02-sistem-rekomendasi-buku)**
+* **[Sistem Manajemen Sekolahan (Khusus pembayaran SPP dan gaji guru)](https://github.com/RipanRenaldi/app-sistem-manajemen-sekolahan)** (php)  
+* **[*Predictive Analytics For Laptop Prices*](https://github.com/RipanRenaldi/project-01-predictiveanalytics)** (python)
+* **[Sistem Rekomendasi Buku dengan Pendekatan *Collaborative Filtering*](https://github.com/RipanRenaldi/project-02-sistem-rekomendasi-buku)** (python)
 
-Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/ripan-renaldi-792442233/) ku yaa.
+Jika kamu tertarik untuk berkenalan dan terhubung, silakan connect dengan akun [Linkedin](https://www.linkedin.com/in/ripan-renaldi-792442233/) berikut.
 
 <p align="left">
 <a href="https://github.com/RipanRenaldi">
